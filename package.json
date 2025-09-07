@@ -1,0 +1,42 @@
+{
+  "name": "@archerjessop/dom-utilities",
+  "version": "1.0.0",
+  "description": "Comprehensive DOM manipulation and data extraction utilities for web applications",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint .",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "dom",
+    "utilities",
+    "extraction",
+    "web-scraping", 
+    "data-extraction",
+    "phone-extraction",
+    "date-calculations",
+    "text-parsing"
+  ],
+  "author": "Archer Jessop",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "jest-environment-jsdom": "^29.5.0",
+    "eslint": "^8.40.0"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/archerjessop/dom-utilities.git"
+  }
+}
